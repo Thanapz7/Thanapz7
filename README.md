@@ -87,5 +87,6 @@ GPA: 3.84
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanapz7&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thanapz7&theme=tokyonight" alt="Top Languages" />
 </p>
+
